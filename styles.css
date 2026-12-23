@@ -53,6 +53,11 @@ h2 { font-size: 1.4rem; font-weight: 500; margin-top: 0; }
   padding: 22px;
 }
 ul { padding-left: 1.1rem; }
+.price {
+  font-size: 2rem;
+  margin: 0 0 8px;
+  color: var(--ink);
+}
 .note, .fine {
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-size: 0.92rem;
